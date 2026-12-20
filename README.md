@@ -126,5 +126,11 @@ The Cleveland subset has 303 patients and 13 inputs. Six patients with missing v
 
 ## Credits
 
-- Original notebook and Streamlit app: [kusumalingaraju](https://github.com/kusumalingaraju/heart-disease-prediction)
-- Rework and extension by [Kavya Arunkumar](https://github.com/kavyaarunkumar006-aru): reproducible training script, cross-validation, Logistic Regression baseline, pruned tree, redesigned explainable app, notebook rewrite and documentation
+**Original project** (notebook and first Streamlit app): built together by a team of three:
+- Kavya Arunkumar ([kavyaarunkumar006-aru](https://github.com/kavyaarunkumar006-aru))
+- Kusuma ([kusumalingaraju](https://github.com/kusumalingaraju))
+- Moksha
+
+Original repository: [kusumalingaraju/heart-disease-prediction](https://github.com/kusumalingaraju/heart-disease-prediction)
+
+**Rework and extension in this fork** by Kavya Arunkumar: reproducible training script, cross-validation, Logistic Regression baseline, pruned decision tree, redesigned explainable app, notebook rewrite and documentation.

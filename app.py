@@ -470,6 +470,8 @@ with tab_about:
 
     st.markdown("##### Credits")
     st.write(
-        "Original notebook and app by [kusumalingaraju](https://github.com/kusumalingaraju). "
-        "Reworked and extended by [Kavya Arunkumar](https://github.com/kavyaarunkumar006-aru)."
+        "Original project built together by a team of three: Kavya Arunkumar "
+        "([kavyaarunkumar006-aru](https://github.com/kavyaarunkumar006-aru)), Kusuma "
+        "([kusumalingaraju](https://github.com/kusumalingaraju)) and Moksha. "
+        "Reworked and extended in this fork by Kavya Arunkumar."
     )
